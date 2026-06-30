@@ -708,10 +708,11 @@ function(app_args) {
       cols_to_show <- c(
         "mode",
         "distance",
-        "duration",
-        "route_short_name",
+        "segment_duration",
+        "route",
         "trip_headsign",
         "departure_time",
+        "wait",
         "arrival_time"
       )
       cols_exist <- cols_to_show[cols_to_show %in% names(display_df)]
